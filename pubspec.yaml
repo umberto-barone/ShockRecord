@@ -1,0 +1,51 @@
+name: shockrecord
+description: "MTB suspension telemetry system."
+publish_to: 'none'
+# version: major.minor.patch+buildNumber
+version: 2.1.1+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  package_info_plus: ^8.0.0
+  #flutter_bluetooth_serial: ^0.4.0
+  flutter_blue_plus: ^1.31.0
+  shared_preferences: ^2.2.0
+  permission_handler: ^11.3.0
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  path: ^1.8.3
+  dio: ^5.4.0
+  csv: ^5.1.1
+  fl_chart: ^0.68.0
+  google_fonts: ^6.1.0
+  wifi_iot:
+  http: ^1.2.0
+  plugin_wifi_connect: ^2.0.1
+  app_settings: ^5.1.1
+  intl: ^0.19.0
+  share_plus: ^10.1.0
+  provider: ^6.1.2
+  file_picker: ^11.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+  # 2. Aggiungi questo blocco alla fine del file (stesso livello di 'flutter:')
+flutter_launcher_icons:
+    android: "launcher_icon"
+    ios: true
+    image_path: "assets/logo.jpg"
+    min_sdk_android: 21 # garantisce la compatibilità con i nuovi Android
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.jpg
+    - CHANGELOG.md
