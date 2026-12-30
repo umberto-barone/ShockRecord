@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": {
+    "version": "2.3.0",
+    "build": 3,
+    "url": "https://github.com/umberto-barone/ShockRecord/releases/download/v2.3.0/shockrecord-v2.3.0.apk",
+    "sha256": "INSERIRE",
+    "notes": "Automatic update check."
+  },
+  "firmware": {}
+}
+
