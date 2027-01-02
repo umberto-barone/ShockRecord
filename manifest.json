@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "app": {
-    "version": "2.3.1",
-    "build": 4,
+    "version": "2.3.2",
+    "build": 5,
     "url": "https://github.com/umberto-barone/ShockRecord/releases/download/v2.3.1/shockrecord.apk",
-    "sha256": "23039f7f0fba6dea1f8f0f6957cd0442cc95bd42d8c7c9658705b770db829642",
+    "sha256": "3a9f29724aadc3345ffa35c971b84f422147bfec5168299ac10f91e7bfcf6749",
     "notes": "Automatic update check."
   },
   "firmware": {}
